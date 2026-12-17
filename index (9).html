@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hodan Pay</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>tailwind.config={theme:{extend:{colors:{brand:'#17665c',dark:'#0f463f',mint:'#e3f3e6'}}}}</script>
+</head>
+<body class="bg-white text-slate-900">
+<header class="border-b">
+  <nav class="mx-auto flex max-w-5xl items-center justify-between px-5 py-4">
+    <a href="#" class="text-xl font-bold text-brand">Hodan Pay</a>
+    <div class="hidden gap-6 text-sm md:flex"><a href="#features" class="py-2 hover:text-brand">Features</a><a href="#pricing" class="py-2 hover:text-brand">Pricing</a><a href="#faq" class="py-2 hover:text-brand">FAQ</a></div>
+    <a href="#join" class="hidden md:inline-block rounded-lg bg-brand px-5 py-3 text-sm font-semibold text-white hover:bg-dark">Sign up</a>
+    <button id="menu-btn" class="text-2xl md:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+  </nav>
+  <div id="mobile-menu" class="hidden flex-col border-t px-5 py-3 md:hidden"><a href="#features" class="py-2 hover:text-brand">Features</a><a href="#pricing" class="py-2 hover:text-brand">Pricing</a><a href="#faq" class="py-2 hover:text-brand">FAQ</a><a href="#join" class="py-2 font-semibold text-brand">Sign up</a></div>
+</header>
+<main>
+<section class="mx-auto grid max-w-5xl items-center gap-10 px-5 py-16 md:grid-cols-2">
+  <div><h1 class="text-4xl font-bold leading-tight md:text-5xl">Banking built for the way you live</h1>
+  <p class="my-5 text-slate-600">One simple account to save, send and spend your money anywhere.</p><a href="#join" class="inline-block rounded-lg bg-brand px-5 py-3 text-sm font-semibold text-white hover:bg-dark">Get started</a></div>
+  <div class="space-y-4 rounded-2xl bg-mint p-8"><div class="flex justify-between rounded-xl bg-white p-4 shadow"><span>Your balance</span><b>$2,400</b></div><div class="flex justify-between rounded-xl bg-white p-4 shadow"><span>Sent to Amina</span><b>$50</b></div><a href="#join" class="block text-center rounded-lg bg-brand px-5 py-3 text-sm font-semibold text-white hover:bg-dark">Send money</a></div>
+</section>
+<section class="mx-auto grid max-w-5xl gap-8 rounded-2xl bg-brand px-5 py-10 text-center text-white sm:grid-cols-3"><div><p class="text-4xl font-bold">75K+</p><p class="text-sm text-emerald-100">Happy users</p></div><div><p class="text-4xl font-bold">12%</p><p class="text-sm text-emerald-100">Cashback</p></div><div><p class="text-4xl font-bold">190+</p><p class="text-sm text-emerald-100">Countries</p></div></section>
+<div id="features">
+<section class="mx-auto grid max-w-5xl items-center gap-10 px-5 py-16 md:grid-cols-2">
+  <div class="space-y-4 rounded-2xl bg-mint p-8 text-slate-800 "><div class="flex justify-between rounded-xl bg-white p-4 shadow"><span>British pound</span><b>£81.50</b></div><div class="flex justify-between rounded-xl bg-white p-4 shadow"><span>US dollar</span><b>$30.10</b></div><div class="flex justify-between rounded-xl bg-white p-4 shadow"><span>Euro</span><b>€40.00</b></div></div>
+  <div><h2 class="text-3xl font-bold">Hold and send many currencies</h2><p class="my-4 text-slate-600">Keep different currencies in one account and exchange them when you need to.</p><a href="#pricing" class="inline-block rounded-lg bg-brand px-5 py-3 text-sm font-semibold text-white hover:bg-dark">Learn more</a></div>
+</section>
+<section class="mx-auto grid max-w-5xl items-center gap-10 px-5 py-16 md:grid-cols-2">
+  <div class="space-y-4 rounded-2xl bg-brand p-8 text-slate-800 md:order-2"><div class="flex justify-between rounded-xl bg-white p-4 shadow"><span>To Ahmed</span><b>€750.00</b></div><div class="flex justify-between rounded-xl bg-white p-4 shadow"><span>Fee</span><b>€0.00</b></div></div>
+  <div><h2 class="text-3xl font-bold">Sending money made easy</h2><p class="my-4 text-slate-600">Send to friends and family in a few taps.</p><a href="#pricing" class="inline-block rounded-lg bg-brand px-5 py-3 text-sm font-semibold text-white hover:bg-dark">Learn more</a></div>
+</section>
+</div>
+<section class="bg-slate-50 px-5 py-16"><div class="mx-auto grid max-w-5xl gap-10 md:grid-cols-2">
+  <h2 class="text-3xl font-bold">Why people choose us</h2><div class="grid gap-6 sm:grid-cols-2"><div><h3 class="font-semibold">Security team</h3><p class="mt-1 text-sm text-slate-600">People who watch over your money.</p></div><div><h3 class="font-semibold">Two-step login</h3><p class="mt-1 text-sm text-slate-600">An extra code protects your account.</p></div><div><h3 class="font-semibold">Safe funds</h3><p class="mt-1 text-sm text-slate-600">Money is held with trusted banks.</p></div><div><h3 class="font-semibold">One account</h3><p class="mt-1 text-sm text-slate-600">See everything in one place.</p></div></div></div></section>
+<section id="pricing" class="mx-auto max-w-3xl px-5 py-16 text-center"><h2 class="text-3xl font-bold">Plans for every budget</h2>
+  <div class="mt-8 grid gap-5 text-left md:grid-cols-2">
+    <div class="rounded-2xl border p-6"><h3 class="font-semibold">Personal</h3><p class="my-4 text-4xl font-bold">$0<span class="text-sm font-normal">/month</span></p><a href="#join" class="inline-block rounded-lg bg-brand px-5 py-3 text-sm font-semibold text-white hover:bg-dark">Try for free</a></div>
+    <div class="rounded-2xl bg-brand p-6 text-white"><h3 class="font-semibold">Business</h3><p class="my-4 text-4xl font-bold">$29<span class="text-sm font-normal">/month</span></p><a href="#join" class="inline-block rounded-lg bg-white px-5 py-3 text-sm font-semibold text-brand">Get started</a></div>
+  </div></section>
+<section id="faq" class="mx-auto max-w-2xl space-y-3 px-5 py-10"><h2 class="text-center text-3xl font-bold">FAQ</h2><details class="rounded-lg bg-slate-50 p-4"><summary class="cursor-pointer font-semibold">What is Hodan Pay?</summary><p class="mt-2 text-sm text-slate-600">A sample app for holding and sending money.</p></details><details class="rounded-lg bg-slate-50 p-4"><summary class="cursor-pointer font-semibold">How do I send money?</summary><p class="mt-2 text-sm text-slate-600">Choose a person, enter the amount and confirm.</p></details><details class="rounded-lg bg-slate-50 p-4"><summary class="cursor-pointer font-semibold">How do I verify my identity?</summary><p class="mt-2 text-sm text-slate-600">Upload a photo of your ID in settings.</p></details></section>
+<section id="join" class="mx-auto my-12 max-w-5xl rounded-2xl bg-mint px-5 py-12 text-center"><h2 class="text-3xl font-bold">Join the people who trust us</h2><p class="my-4 text-slate-600">Open your account in minutes.</p><a href="#" class="inline-block rounded-lg bg-brand px-5 py-3 text-sm font-semibold text-white hover:bg-dark">Open account</a></section>
+</main>
+<footer class="bg-brand px-5 py-10 text-white"><div class="mx-auto grid max-w-5xl grid-cols-2 gap-8 md:grid-cols-4"><div><h4 class="font-semibold">Platform</h4><p class="mt-2 text-sm leading-7 text-emerald-100">Web<br>Mobile</p></div><div><h4 class="font-semibold">Features</h4><p class="mt-2 text-sm leading-7 text-emerald-100">Transfers<br>Exchange</p></div><div><h4 class="font-semibold">Company</h4><p class="mt-2 text-sm leading-7 text-emerald-100">About<br>Careers</p></div><div><h4 class="font-semibold">Legal</h4><p class="mt-2 text-sm leading-7 text-emerald-100">Terms<br>Privacy</p></div></div><p class="mt-8 text-center text-sm">© 2026 Hodan Pay</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
